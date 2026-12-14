@@ -1,0 +1,31 @@
+DOCUMENT CORU_DEV_INTERFACE_REGISTRY
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 registry rules for coru-agent/coru-dev interfaces"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE INTERFACES
+  KIND = "soa-service"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "interfaces"
+  ROOTS = ["docs/interfaces/koru-interface-registry.yaml"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION KORU_INTERFACES_V1
+  SCHEMA = "wellmanifest.scope/service-catalog/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "docs/interfaces/generated/koru-interfaces.projection.json"
+  ALSO_EMIT = ["toon@1"]
+  SORT_BY = ["id"]
+END
+
+RULE REG-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+
+RULE REG-IFC-001 TYPE REQUIRED
+WHEN ENTRY.ID != ""
+DO INCLUDE TARGET = KORU_INTERFACES_V1

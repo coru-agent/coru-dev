@@ -1,0 +1,15 @@
+# wellmanifest.registry/toon@1 projection=KORU_INTERFACES_V1 schema=wellmanifest.scope/service-catalog/v1
+entries[13]{id,uri,source_kind,effects}:
+  antigravity_native_send,soa-service://antigravity_native_send,soa-service,read
+  chat_history_antigravity_pb_readonly,soa-service://chat_history_antigravity_pb_readonly,soa-service,read
+  chat_history_cursor_sqlite,soa-service://chat_history_cursor_sqlite,soa-service,read
+  dashboard_rest,soa-service://dashboard_rest,soa-service,read
+  filesystem_planfile,soa-service://filesystem_planfile,soa-service,read
+  mcp_stdio_server,soa-service://mcp_stdio_server,soa-service,read
+  os_injector_wtype,soa-service://os_injector_wtype,soa-service,read
+  os_injector_xdotool,soa-service://os_injector_xdotool,soa-service,read
+  os_injector_ydotool,soa-service://os_injector_ydotool,soa-service,read
+  plugin_socket_jetbrains,soa-service://plugin_socket_jetbrains,soa-service,read
+  plugin_socket_vscode_family,soa-service://plugin_socket_vscode_family,soa-service,read
+  subprocess_local_tools,soa-service://subprocess_local_tools,soa-service,read
+  windsurf_native_send,soa-service://windsurf_native_send,soa-service,read

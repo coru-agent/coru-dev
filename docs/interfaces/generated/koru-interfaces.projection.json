@@ -1,0 +1,157 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "antigravity_native_send",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://antigravity_native_send"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "chat_history_antigravity_pb_readonly",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://chat_history_antigravity_pb_readonly"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "chat_history_cursor_sqlite",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://chat_history_cursor_sqlite"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "dashboard_rest",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://dashboard_rest"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "filesystem_planfile",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://filesystem_planfile"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "mcp_stdio_server",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://mcp_stdio_server"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "os_injector_wtype",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://os_injector_wtype"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "os_injector_xdotool",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://os_injector_xdotool"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "os_injector_ydotool",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://os_injector_ydotool"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "plugin_socket_jetbrains",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://plugin_socket_jetbrains"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "plugin_socket_vscode_family",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://plugin_socket_vscode_family"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "subprocess_local_tools",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://subprocess_local_tools"
+    },
+    {
+      "content_sha256": "sha256:b95d77f3a8647e437a52a06e09abec7b1df1cd3c9b707c8c8e4e09af616234f3",
+      "effects": [
+        "read"
+      ],
+      "id": "windsurf_native_send",
+      "source_id": "INTERFACES",
+      "source_kind": "soa-service",
+      "source_path": "docs/interfaces/koru-interface-registry.yaml",
+      "uri": "soa-service://windsurf_native_send"
+    }
+  ],
+  "entry_count": 13,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "KORU_INTERFACES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "docs/interfaces/koru-interface-registry.registry.policy",
+  "spec_sha256": "sha256:3c42adb614fa4fe89eaf598cdbd4caf490295608c98064fdf88cecd4b30e029b",
+  "target_schema": "wellmanifest.scope/service-catalog/v1",
+  "ttl": null
+}
